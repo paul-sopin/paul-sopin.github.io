@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Monda:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<header>
+    <h1 class = "draggable monda-400">Paul Sopin</h1>
+</header>
+<style>
+h1 {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-decoration: underline;
+    user-select: None;
+    position: absolute;
+    font-size: 150px;
+    text-decoration-thickness: 5px;
+    left: 56%;
+    top: -7%;
+}
+
+.monda-400 {
+  font-family: "Monda", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.image {
+    width: 200px;
+    height: 150px;
+}
+
+.row-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+</style>
+<body>
+    <h2 class="monda-400" style="font-size: 55px; text-decoration: underline;"> Projects:</h2>
+    <div class="row-container">
+        <a class="monda-400" style="font-size: 30px;" href="https://github.com/paul-sopin/arduino-reaction-speed-game" target="_blank">Arduion Reaction Speed Test</a>
+        <img src="reactionspeedtest.jpg" alt="Reaction Speed Test" class="image">
+    </div>
+    <div class="row-container">
+        <a class="monda-400" style="font-size: 30px;" href="https://github.com/BWSI-Best-Team/bwsi-micro-grand-prix-2026" target="_blank">BWSI MIT Micro Grand Prix (1st place)</a>
+        <img src="track_map.png" alt="Micro Grand Prix" class="image">
+    </div>
+</body>
+</html>
